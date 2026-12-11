@@ -87,7 +87,8 @@ Mostly working with TypeScript, React, Laravel, and NestJS.
         <img src="https://img.shields.io/badge/NestJS-0f172a?style=flat-square&logo=nestjs&logoColor=E0234E" />
         <img src="https://img.shields.io/badge/Laravel-0f172a?style=flat-square&logo=laravel&logoColor=FF2D20" />
         <img src="https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=3776AB" />
-        <img src="https://img.shields.io/badge/RESTful_APIs-0f172a?style=flat-square&logo=fastapi&logoColor=60a5fa" />
+        <img src="https://img.shields.io/badge/FastAPI-0f172a?style=flat-square&logo=fastapi&logoColor=009688" />
+        <img src="https://img.shields.io/badge/RESTful_APIs-0f172a?style=flat-square&logo=swagger&logoColor=85EA2D" />
       </p>
     </td>
   </tr>
