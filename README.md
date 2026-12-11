@@ -37,16 +37,6 @@
 | `Focus` | End-to-End Web Apps (Frontend, Backend APIs, Databases) |
 | `GitHub` | [github.com/Fairuz-DevCode](https://github.com/Fairuz-DevCode) |
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0f172a&height=110&section=footer" width="100%" />
-</p>
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0f172a&height=110&section=header&text=About%20Me&fontSize=28&fontColor=60a5fa&fontAlignY=55" width="100%" />
-</p>
-
 ```text
 Informatics student & full-stack web developer who enjoys building
 end-to-end web applications—from responsive UIs to backend APIs and databases.
