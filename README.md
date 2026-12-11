@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0f172a&height=80&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0f172a&height=110&section=footer" width="100%" />
 </p>
 
 ---
@@ -38,7 +38,7 @@
 | `GitHub` | [github.com/Fairuz-DevCode](https://github.com/Fairuz-DevCode) |
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0f172a&height=80&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0f172a&height=110&section=footer" width="100%" />
 </p>
 
 ---
@@ -55,7 +55,7 @@ Mostly working with TypeScript, React, Laravel, and NestJS.
 ```
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0f172a&height=80&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0f172a&height=110&section=footer" width="100%" />
 </p>
 
 ---
