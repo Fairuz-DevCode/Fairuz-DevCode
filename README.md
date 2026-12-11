@@ -70,7 +70,7 @@ Mostly working with TypeScript, React, Laravel, and NestJS.
       <h4 align="center">· Frontend Development ·</h4>
       <p align="center">
         <img src="https://img.shields.io/badge/HTML5-0f172a?style=flat-square&logo=html5&logoColor=E34F26" />
-        <img src="https://img.shields.io/badge/CSS3-0f172a?style=flat-square&logo=css3&logoColor=1572B6" />
+        <img src="https://img.shields.io/badge/CSS3-0f172a?style=flat-square&logo=css&logoColor=1572B6" />
         <img src="https://img.shields.io/badge/JavaScript-0f172a?style=flat-square&logo=javascript&logoColor=F7DF1E" />
         <img src="https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=3178C6" />
         <img src="https://img.shields.io/badge/React-0f172a?style=flat-square&logo=react&logoColor=61DAFB" />
