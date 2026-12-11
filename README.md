@@ -93,18 +93,21 @@ Mostly working with TypeScript, React, Laravel, and NestJS.
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4 align="center">· Architecture & Testing ·</h4>
+      <h4 align="center">· Databases & ORM ·</h4>
       <p align="center">
-        <img src="https://img.shields.io/badge/Turborepo-0f172a?style=flat-square&logo=turborepo&logoColor=EF4444" />
-        <img src="https://img.shields.io/badge/Playwright-0f172a?style=flat-square&logo=playwright&logoColor=2EAD33" />
-        <img src="https://img.shields.io/badge/Docker-0f172a?style=flat-square&logo=docker&logoColor=2496ED" />
+        <img src="https://img.shields.io/badge/PostgreSQL-0f172a?style=flat-square&logo=postgresql&logoColor=4169E1" />
+        <img src="https://img.shields.io/badge/MySQL-0f172a?style=flat-square&logo=mysql&logoColor=4479A1" />
+        <img src="https://img.shields.io/badge/Prisma-0f172a?style=flat-square&logo=prisma&logoColor=ffffff" />
       </p>
     </td>
     <td width="50%" valign="top">
-      <h4 align="center">· Tools ·</h4>
+      <h4 align="center">· Tools & Cloud ·</h4>
       <p align="center">
         <img src="https://img.shields.io/badge/Git-0f172a?style=flat-square&logo=git&logoColor=F05033" />
         <img src="https://img.shields.io/badge/GitHub-0f172a?style=flat-square&logo=github&logoColor=ffffff" />
+        <img src="https://img.shields.io/badge/Docker-0f172a?style=flat-square&logo=docker&logoColor=2496ED" />
+        <img src="https://img.shields.io/badge/Turborepo-0f172a?style=flat-square&logo=turborepo&logoColor=EF4444" />
+        <img src="https://img.shields.io/badge/Playwright-0f172a?style=flat-square&logo=playwright&logoColor=2EAD33" />
         <img src="https://img.shields.io/badge/VS_Code-0f172a?style=flat-square&logo=visual-studio-code&logoColor=007ACC" />
       </p>
     </td>
