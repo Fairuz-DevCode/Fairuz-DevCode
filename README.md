@@ -98,6 +98,7 @@ Mostly working with TypeScript, React, Laravel, and NestJS.
       <p align="center">
         <img src="https://img.shields.io/badge/PostgreSQL-0f172a?style=flat-square&logo=postgresql&logoColor=4169E1" />
         <img src="https://img.shields.io/badge/MySQL-0f172a?style=flat-square&logo=mysql&logoColor=4479A1" />
+        <img src="https://img.shields.io/badge/Supabase-0f172a?style=flat-square&logo=supabase&logoColor=3FCF8E" />
         <img src="https://img.shields.io/badge/Prisma-0f172a?style=flat-square&logo=prisma&logoColor=ffffff" />
       </p>
     </td>
