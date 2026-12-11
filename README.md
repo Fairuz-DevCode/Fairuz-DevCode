@@ -111,7 +111,7 @@ Mostly working with TypeScript, React, Laravel, and NestJS.
         <img src="https://img.shields.io/badge/Jest-0f172a?style=flat-square&logo=jest&logoColor=C21325" />
         <img src="https://img.shields.io/badge/AWS-0f172a?style=flat-square&logo=amazonwebservices&logoColor=FF9900" />
         <img src="https://img.shields.io/badge/Playwright-0f172a?style=flat-square&logo=playwright&logoColor=2EAD33" />
-        <img src="https://img.shields.io/badge/VS_Code-0f172a?style=flat-square&logo=visual-studio-code&logoColor=007ACC" />
+        <img src="https://img.shields.io/badge/VS_Code-0f172a?style=flat-square&logo=vscodium&logoColor=007ACC" />
       </p>
     </td>
   </tr>
