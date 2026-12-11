@@ -12,6 +12,12 @@
 
 <!-- Profile Badges -->
 <p align="center">
+  <a href="https://fairuzirhab.my.id">
+    <img src="https://img.shields.io/badge/Portfolio-fairuzirhab.my.id-ef4444?style=for-the-badge&labelColor=0f172a&logo=vercel&logoColor=ffffff" />
+  </a>
+  <a href="https://www.linkedin.com/in/fairuz-irhab-857859453/">
+    <img src="https://img.shields.io/badge/LinkedIn-Fairuz%20Irhab-0A66C2?style=for-the-badge&labelColor=0f172a" />
+  </a>
   <a href="https://github.com/Fairuz-DevCode">
     <img src="https://img.shields.io/badge/GitHub-Fairuz--DevCode-0f172a?style=for-the-badge&logo=github&logoColor=60a5fa" />
   </a>
