@@ -20,9 +20,7 @@
 
 ### 🚀 About Me
 
-- 🔭 **Current Focus:** Building scalable full-stack TypeScript applications, monorepos, and interactive web experiences.
-- 🌱 **Exploring:** WebGIS mapping, end-to-end testing with Playwright, and production-ready Docker workflows.
-- 💡 **What I Build:** Full-stack monorepos, geospatial hotspot mapping dashboards, and modern React portfolios.
+Informatics student who enjoys turning ideas into working web apps—from frontend interfaces to backend APIs and WebGIS maps. Currently messing around with TypeScript, React, Laravel, and NestJS.
 
 ---
 
