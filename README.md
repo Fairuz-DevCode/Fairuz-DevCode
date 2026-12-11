@@ -20,7 +20,7 @@
 
 ### 🚀 About Me
 
-Informatics student who enjoys turning ideas into working web apps—from frontend interfaces to backend APIs and WebGIS maps. Currently messing around with TypeScript, React, Laravel, and NestJS.
+Informatics student & full-stack web developer who enjoys building end-to-end web apps—from responsive UIs to backend APIs and databases. Mostly working with TypeScript, React, Laravel, and NestJS.
 
 ---
 
