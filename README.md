@@ -1,36 +1,101 @@
 <!-- Header Banner -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:312e81,100:0f172a&height=200&section=header&text=Fairuz%20Irhab&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Web%20Developer%20%7C%20Informatics%20Student&descAlignY=58&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0f172a&height=180&section=header&text=Hi%20there%20%F0%9F%91%8B%2C%20I'm%20Fairuz!&fontSize=42&fontColor=60a5fa&animation=fadeIn&fontAlignY=45" width="100%" />
 </p>
 
-<!-- Animated Typing Subtitle -->
+<!-- Typing Subtitle -->
 <p align="center">
   <a href="https://github.com/Fairuz-DevCode">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=818CF8&center=true&vCenter=true&width=600&lines=Building+Full-Stack+TypeScript+Monorepos;Crafting+Interactive+React+%26+WebGIS+Apps;Containerizing+Workflows+with+Docker" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=93C5FD&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer+%26+Informatics+Student;Building+end-to-end+apps+with+TypeScript%2C+React%2C+Laravel+%26+NestJS" alt="Typing SVG" />
   </a>
 </p>
 
+<!-- Profile Badges -->
 <p align="center">
-  <a href="https://github.com/Fairuz-DevCode?tab=repositories">
-    <img src="https://img.shields.io/badge/GitHub-Fairuz--DevCode-181717?style=for-the-badge&logo=github" />
+  <a href="https://github.com/Fairuz-DevCode">
+    <img src="https://img.shields.io/badge/GitHub-Fairuz--DevCode-0f172a?style=for-the-badge&logo=github&logoColor=60a5fa" />
   </a>
+  <img src="https://img.shields.io/github/followers/Fairuz-DevCode?label=Followers&style=for-the-badge&color=1d4ed8&labelColor=0f172a&logo=github&logoColor=60a5fa" />
+  <img src="https://komarev.com/ghpvc/?username=Fairuz-DevCode&label=Profile%20Views&style=for-the-badge&color=2563eb&labelColor=0f172a" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0f172a&height=80&section=footer" width="100%" />
 </p>
 
 ---
 
-### 🚀 About Me
+### `$ whoami`
 
-Informatics student & full-stack web developer who enjoys building end-to-end web apps—from responsive UIs to backend APIs and databases. Mostly working with TypeScript, React, Laravel, and NestJS.
+| field | value |
+| :--- | :--- |
+| `Name` | Fairuz Irhab |
+| `Roles` | Full-Stack Web Developer |
+| `Major` | Informatics Student |
+| `Focus` | End-to-End Web Apps (Frontend, Backend APIs, Databases) |
+| `GitHub` | [github.com/Fairuz-DevCode](https://github.com/Fairuz-DevCode) |
 
 ---
 
-### 🛠️ Tech Stack & Tools
+### `About Me`
 
-<p align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,py,html,css,react,vite,astro,tailwind,laravel,nestjs,docker,git,vscode&perline=7" />
-  </a>
-</p>
+```text
+Informatics student & full-stack web developer who enjoys building
+end-to-end web applications—from responsive UIs to backend APIs and databases.
+
+Mostly working with TypeScript, React, Laravel, and NestJS.
+```
+
+---
+
+### `$ Technical Arsenal`
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="center">· Frontend Development ·</h4>
+      <p align="center">
+        <img src="https://img.shields.io/badge/HTML5-0f172a?style=flat-square&logo=html5&logoColor=E34F26" />
+        <img src="https://img.shields.io/badge/CSS3-0f172a?style=flat-square&logo=css3&logoColor=1572B6" />
+        <img src="https://img.shields.io/badge/JavaScript-0f172a?style=flat-square&logo=javascript&logoColor=F7DF1E" />
+        <img src="https://img.shields.io/badge/TypeScript-0f172a?style=flat-square&logo=typescript&logoColor=3178C6" />
+        <img src="https://img.shields.io/badge/React-0f172a?style=flat-square&logo=react&logoColor=61DAFB" />
+        <img src="https://img.shields.io/badge/Vite-0f172a?style=flat-square&logo=vite&logoColor=646CFF" />
+        <img src="https://img.shields.io/badge/Astro-0f172a?style=flat-square&logo=astro&logoColor=FF5D01" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-0f172a?style=flat-square&logo=tailwind-css&logoColor=38B2AC" />
+        <img src="https://img.shields.io/badge/shadcn%2Fui-0f172a?style=flat-square&logo=shadcnui&logoColor=ffffff" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="center">· Backend & APIs ·</h4>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Node.js-0f172a?style=flat-square&logo=nodedotjs&logoColor=339933" />
+        <img src="https://img.shields.io/badge/NestJS-0f172a?style=flat-square&logo=nestjs&logoColor=E0234E" />
+        <img src="https://img.shields.io/badge/Laravel-0f172a?style=flat-square&logo=laravel&logoColor=FF2D20" />
+        <img src="https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=3776AB" />
+        <img src="https://img.shields.io/badge/RESTful_APIs-0f172a?style=flat-square&logo=fastapi&logoColor=60a5fa" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4 align="center">· Architecture & Testing ·</h4>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Turborepo-0f172a?style=flat-square&logo=turborepo&logoColor=EF4444" />
+        <img src="https://img.shields.io/badge/Playwright-0f172a?style=flat-square&logo=playwright&logoColor=2EAD33" />
+        <img src="https://img.shields.io/badge/Docker-0f172a?style=flat-square&logo=docker&logoColor=2496ED" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h4 align="center">· Tools ·</h4>
+      <p align="center">
+        <img src="https://img.shields.io/badge/Git-0f172a?style=flat-square&logo=git&logoColor=F05033" />
+        <img src="https://img.shields.io/badge/GitHub-0f172a?style=flat-square&logo=github&logoColor=ffffff" />
+        <img src="https://img.shields.io/badge/VS_Code-0f172a?style=flat-square&logo=visual-studio-code&logoColor=007ACC" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -58,15 +123,10 @@ Informatics student & full-stack web developer who enjoys building end-to-end we
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Fairuz-DevCode&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a" height="170" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fairuz-DevCode&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Fairuz-DevCode&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=60a5fa&icon_color=3b82f6" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Fairuz-DevCode&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=60a5fa" height="170" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Fairuz-DevCode&theme=tokyonight&hide_border=true&background=0f172a" />
-</p>
-
-<!-- Footer Wave -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:312e81,100:0f172a&height=100&section=footer" width="100%" />
+  <img src="https://streak-stats.demolab.com?user=Fairuz-DevCode&theme=tokyonight&hide_border=true&background=0f172a&ring=3b82f6&fire=60a5fa&currStreakLabel=60a5fa" />
 </p>
