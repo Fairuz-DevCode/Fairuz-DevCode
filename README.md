@@ -117,7 +117,7 @@ Mostly working with TypeScript, React, Laravel, and NestJS.
   <tr>
     <td width="33%" valign="top">
       <h4 align="center"><a href="https://github.com/Fairuz-DevCode/NEXA">⚡ NEXA</a></h4>
-      <p align="center">Full-stack TypeScript monorepo powered by <b>Turborepo</b>, complete with <b>Docker Compose</b> and <b>Playwright</b> E2E tests.</p>
+      <p align="center">Full-stack TypeScript monorepo complete with <b>Docker Compose</b> and <b>Playwright</b> E2E tests.</p>
     </td>
     <td width="33%" valign="top">
       <h4 align="center"><a href="https://github.com/Fairuz-DevCode/FIRMS-WEBGIS">🗺️ FIRMS-WEBGIS</a></h4>
