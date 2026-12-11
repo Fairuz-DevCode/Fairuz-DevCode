@@ -39,24 +39,24 @@
     </thead>
     <tbody>
       <tr>
-        <td><code>Name</code></td>
-        <td>Fairuz Irhab</td>
+        <td align="left"><code>Name</code></td>
+        <td align="left">Fairuz Irhab</td>
       </tr>
       <tr>
-        <td><code>Roles</code></td>
-        <td>Full-Stack Web Developer</td>
+        <td align="left"><code>Roles</code></td>
+        <td align="left">Full-Stack Web Developer</td>
       </tr>
       <tr>
-        <td><code>Major</code></td>
-        <td>Informatics Student</td>
+        <td align="left"><code>Major</code></td>
+        <td align="left">Informatics Student</td>
       </tr>
       <tr>
-        <td><code>Focus</code></td>
-        <td>End-to-End Web Apps (Frontend, Backend APIs, Databases)</td>
+        <td align="left"><code>Focus</code></td>
+        <td align="left">End-to-End Web Apps (Frontend, Backend APIs, Databases)</td>
       </tr>
       <tr>
-        <td><code>GitHub</code></td>
-        <td><a href="https://github.com/Fairuz-DevCode">github.com/Fairuz-DevCode</a></td>
+        <td align="left"><code>GitHub</code></td>
+        <td align="left"><a href="https://github.com/Fairuz-DevCode">github.com/Fairuz-DevCode</a></td>
       </tr>
     </tbody>
   </table>
