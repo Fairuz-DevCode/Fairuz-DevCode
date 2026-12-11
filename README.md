@@ -25,7 +25,9 @@
 
 ---
 
-### `$ whoami`
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0f172a&height=70&section=header&text=%24%20whoami&fontSize=24&fontColor=60a5fa&fontAlignY=60" width="100%" />
+</p>
 
 | field | value |
 | :--- | :--- |
@@ -37,7 +39,9 @@
 
 ---
 
-### `About Me`
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0f172a&height=70&section=header&text=About%20Me&fontSize=24&fontColor=60a5fa&fontAlignY=60" width="100%" />
+</p>
 
 ```text
 Informatics student & full-stack web developer who enjoys building
@@ -48,7 +52,9 @@ Mostly working with TypeScript, React, Laravel, and NestJS.
 
 ---
 
-### `$ Technical Arsenal`
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0f172a&height=70&section=header&text=%24%20Technical%20Arsenal&fontSize=24&fontColor=60a5fa&fontAlignY=60" width="100%" />
+</p>
 
 <table>
   <tr>
@@ -99,7 +105,9 @@ Mostly working with TypeScript, React, Laravel, and NestJS.
 
 ---
 
-### 📂 Featured Projects
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0f172a&height=70&section=header&text=Featured%20Projects&fontSize=24&fontColor=60a5fa&fontAlignY=60" width="100%" />
+</p>
 
 <table>
   <tr>
@@ -120,7 +128,9 @@ Mostly working with TypeScript, React, Laravel, and NestJS.
 
 ---
 
-### 📊 GitHub Stats
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0f172a&height=70&section=header&text=GitHub%20Stats&fontSize=24&fontColor=60a5fa&fontAlignY=60" width="100%" />
+</p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Fairuz-DevCode&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=60a5fa&icon_color=3b82f6" height="170" />
