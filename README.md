@@ -29,13 +29,38 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0f172a&height=110&section=header&text=%24%20whoami&fontSize=28&fontColor=60a5fa&fontAlignY=55" width="100%" />
 </p>
 
-| field | value |
-| :--- | :--- |
-| `Name` | Fairuz Irhab |
-| `Roles` | Full-Stack Web Developer |
-| `Major` | Informatics Student |
-| `Focus` | End-to-End Web Apps (Frontend, Backend APIs, Databases) |
-| `GitHub` | [github.com/Fairuz-DevCode](https://github.com/Fairuz-DevCode) |
+<div align="center">
+  <table>
+    <thead>
+      <tr>
+        <th align="left">field</th>
+        <th align="left">value</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td><code>Name</code></td>
+        <td>Fairuz Irhab</td>
+      </tr>
+      <tr>
+        <td><code>Roles</code></td>
+        <td>Full-Stack Web Developer</td>
+      </tr>
+      <tr>
+        <td><code>Major</code></td>
+        <td>Informatics Student</td>
+      </tr>
+      <tr>
+        <td><code>Focus</code></td>
+        <td>End-to-End Web Apps (Frontend, Backend APIs, Databases)</td>
+      </tr>
+      <tr>
+        <td><code>GitHub</code></td>
+        <td><a href="https://github.com/Fairuz-DevCode">github.com/Fairuz-DevCode</a></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 ```text
 Informatics student & full-stack web developer who enjoys building
