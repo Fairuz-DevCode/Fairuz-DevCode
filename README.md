@@ -30,7 +30,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,py,html,css,react,vite,tailwind,docker,githubactions,git,vscode&perline=6" />
+    <img src="https://skillicons.dev/icons?i=ts,js,py,html,css,react,vite,astro,tailwind,laravel,nestjs,docker,githubactions,git,vscode&perline=8" />
   </a>
 </p>
 
